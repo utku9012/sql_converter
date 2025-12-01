@@ -1,0 +1,10 @@
+{
+  "db_server": "UTKU\\SQLEXPRESS",
+  "db_name": "practice",
+  "db_user": "",
+  "use_windows_auth": true,
+  "include_create": true,
+  "drop_table": true,
+  "cleaning_mode": "keep",
+  "geometry": "750x851+104+92"
+}
